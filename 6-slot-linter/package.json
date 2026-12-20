@@ -1,0 +1,19 @@
+{
+  "name": "dating-photo-6slot-linter",
+  "version": "1.0.0",
+  "description": "Zero-dependency 6-slot dating profile photo linter checking 4:5 crop loss, Rec.709 exposure, color cast, and duplicate photo roles.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/linter.test.mjs",
+    "demo": "node src/demo.mjs"
+  },
+  "keywords": [
+    "dating-profile",
+    "image-audit",
+    "aspect-ratio",
+    "typescript",
+    "rec709",
+    "canvas"
+  ],
+  "license": "MIT"
+}
