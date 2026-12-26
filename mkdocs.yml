@@ -1,0 +1,14 @@
+site_name: Natural Dating Photo Prompts & 6-Slot QA Docs
+site_description: Open-source 4:5 crop-loss benchmarks, Rec.709 lighting thresholds, 6-slot lineup linter, and natural-light portrait prompt engineering notes for Hinge, Tinder, and Bumble.
+repo_url: https://github.com/datingphotos/natural-dating-photo-prompts
+repo_name: datingphotos/natural-dating-photo-prompts
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - content.code.copy
+nav:
+  - Overview: index.md
+  - 4:5 Crop & Rec.709 Benchmarks: crop-and-lighting-benchmarks.md
+  - 6-Slot Lineup Linter: six-slot-linter.md
+  - Natural Portrait Prompt Rules: natural-prompts-guide.md
